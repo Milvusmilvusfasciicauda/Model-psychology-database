@@ -2,7 +2,7 @@
 
 <span style="font-size: 1.3em;">*All lists quoted from: Model, Hansgeorg, and Dermot Bradley. Generalfeldmarschall Walter Model (1891-1945) : Dokumentation eines Soldatenlebens.*</span>
 
-<span style="font-size: 1.3em;">*Links lead to further research into specific terms and conditions,*</span>
+<span style="font-size: 1.3em;">*Links lead to further research into specific terms and conditions.*</span>
 
 **27. 02. 1909** Eintritt als *Fahnenjunker* in das Infanterie-Regiment-von Alvensleben
 
