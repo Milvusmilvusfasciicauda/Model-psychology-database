@@ -1,6 +1,6 @@
 <span style="font-size: 1.5em;">**This section includes a list of medals or decorations bestowed to Model during this era.**</span>
 
-<span style="font-size: 1.3em;">*list quoted from: Model, Hansgeorg, and Dermot Bradley. Generalfeldmarschall Walter Model (1891-1945) : Dokumentation eines Soldatenlebens.*</span>
+<span style="font-size: 1.3em;">*List quoted from: Model, Hansgeorg, and Dermot Bradley. Generalfeldmarschall Walter Model (1891-1945) : Dokumentation eines Soldatenlebens.*</span>
 
 <span style="font-size: 1.3em;">*Links lead to further research into specific terms and conditions.*</span>
 
