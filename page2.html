@@ -50,30 +50,26 @@
     return false;
   }
 
+  // 1. Catch every link click on the page, including ones inside zero-md
+  document.addEventListener('click', e => {
+    const a = e.composedPath().find(n => n.tagName === 'A' && n.href);
+    if (!a) return;
+    const url = new URL(a.href, location.href);
+    if (!url.hash || url.pathname !== location.pathname) return;
+    const id = decodeURIComponent(url.hash.slice(1));
+    if (jumpTo(id)) {
+      e.preventDefault();
+      if (location.hash !== url.hash) history.pushState(null, '', url.hash);
+    }
+  }, true);
+
+  // 2. Jump on page load / typed URLs, once each .md has rendered
   function jumpToHash() {
     const id = decodeURIComponent(location.hash.slice(1));
     if (id) jumpTo(id);
   }
-
-  document.querySelectorAll('zero-md').forEach(z => {
-    // jump after each .md finishes loading (for links from other pages / typed URLs)
-    z.addEventListener('zero-md-rendered', () => {
-      jumpToHash();
-
-      // catch clicks on links inside this .md file
-      z.shadowRoot.addEventListener('click', e => {
-        const a = e.target.closest('a');
-        if (!a) return;
-        const hash = new URL(a.href, location.href).hash;
-        if (!hash) return;
-        e.preventDefault();
-        const id = decodeURIComponent(hash.slice(1));
-        history.pushState(null, '', hash);
-        jumpTo(id);
-      });
-    });
-  });
-
+  document.querySelectorAll('zero-md').forEach(z =>
+    z.addEventListener('zero-md-rendered', jumpToHash));
   window.addEventListener('hashchange', jumpToHash);
 </script>
 <body>
