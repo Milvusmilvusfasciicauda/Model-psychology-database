@@ -42,17 +42,38 @@
     </style>
 </head>
     <script>
-  function jumpToHash() {
-    const id = decodeURIComponent(location.hash.slice(1));
-    if (!id) return;
+  function jumpTo(id) {
     for (const z of document.querySelectorAll('zero-md')) {
       const el = z.shadowRoot && z.shadowRoot.getElementById(id);
-      if (el) { el.scrollIntoView(); return; }
+      if (el) { el.scrollIntoView(); return true; }
     }
+    return false;
   }
+
+  function jumpToHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id) jumpTo(id);
+  }
+
   document.querySelectorAll('zero-md').forEach(z => {
-    z.addEventListener('zero-md-rendered', jumpToHash);
+    // jump after each .md finishes loading (for links from other pages / typed URLs)
+    z.addEventListener('zero-md-rendered', () => {
+      jumpToHash();
+
+      // catch clicks on links inside this .md file
+      z.shadowRoot.addEventListener('click', e => {
+        const a = e.target.closest('a');
+        if (!a) return;
+        const hash = new URL(a.href, location.href).hash;
+        if (!hash) return;
+        e.preventDefault();
+        const id = decodeURIComponent(hash.slice(1));
+        history.pushState(null, '', hash);
+        jumpTo(id);
+      });
+    });
   });
+
   window.addEventListener('hashchange', jumpToHash);
 </script>
 <body>
