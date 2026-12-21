@@ -11,3 +11,12 @@
 **18. 06. 1909** *Fahnenjunker-Gefreiter*
 
 **09. 08. 1909** *Fahenenjunker-Unteroffizier*, Kriegsschule Neiße
+
+**21. 09. 1909** Zeugnis der Reife zum *Fähnrich*
+
+**19. 11. 1909** *Fähnrich*, Patent: 19. 11. 1909 D
+
+**22. 08. 1910** *Leutnant*, Patent: 22. 8. 1908 Ss. in der 5. Kompanie (RL 1912: 4. Kompanie)
+
+**01. 10. 1913** Adjutant des I./Infanterie-Regiment Nr. 52 in Crossen (bis 23. 12. 1914)
+
