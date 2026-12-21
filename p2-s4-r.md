@@ -20,3 +20,4 @@
 
 **01. 10. 1913** Adjutant des I./Infanterie-Regiment Nr. 52 in Crossen (bis 23. 12. 1914)
 
+**18. 08. 1914** [A battle happened here...](page2.html#Schlacht-an-der-Gette)
