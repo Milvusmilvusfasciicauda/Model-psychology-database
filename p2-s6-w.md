@@ -4,5 +4,5 @@
 
 <span style="font-size: 1.3em;">*Links lead to further research into specific terms and conditions.*</span>
 
-<a id="Schlacht an der Gette"></a>
+<a id="Schlacht-an-der-Gette"></a>
 **18. 08. 1914** Schlacht an der Gette (bis 19. 8. 1914)
