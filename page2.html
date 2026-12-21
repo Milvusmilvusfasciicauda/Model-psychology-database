@@ -41,6 +41,20 @@
         h2 { color: #101417; }
     </style>
 </head>
+    <script>
+  function jumpToHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    for (const z of document.querySelectorAll('zero-md')) {
+      const el = z.shadowRoot && z.shadowRoot.getElementById(id);
+      if (el) { el.scrollIntoView(); return; }
+    }
+  }
+  document.querySelectorAll('zero-md').forEach(z => {
+    z.addEventListener('zero-md-rendered', jumpToHash);
+  });
+  window.addEventListener('hashchange', jumpToHash);
+</script>
 <body>
 
     <header>
