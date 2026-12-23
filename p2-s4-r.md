@@ -118,3 +118,24 @@
 
 **04. 08. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Stellungskämpfe-an-der-Vesle)
 
+**29. 08. 1918** durch A. K. o. in den Generalstab der Armee versetzt
+
+**30. 08. 1918** als Ib in den Generalstab der 36. Reserve-Division versetzt (bis 21. 12. 1918)
+
+**31. 08. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Kämpfe-an-der-Front-Armentières-Lens)
+
+**01. 10. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Abwehrschlacht-in-Flandern-1918)
+
+**18. 10. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Kämpfe-zwischen-Deule-Kanal-und-Schelde)
+
+**20. 10. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Kämpfe-in-der-Hartmann-Stellung-an-der-Schelde)
+
+**25. 10. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Schlacht-an-der-Lys)
+
+**02. 11. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Nachhutkämpfe-beiderseits-der-Schelde)
+
+**05. 11. 1918** [A battle happened here...Rank: *Hauptmann*](page2.html#Rückzugskämpfe-in-der-Antwerpen-Maas-Stellung)
+
+**02. 12. 1918** Räumung der besetzen Gebiete und Marsch in die Heimat (bis 11. 11. 1918)
+
+**22. 12. 1918** Übertritt in das Generalkommando XVII. Armeekorps im Grenzschutz Ost-Westpreußen
