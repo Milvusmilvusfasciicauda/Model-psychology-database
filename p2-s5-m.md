@@ -15,3 +15,5 @@
 **22. 11. 1917** K. u. k. Österreichisch-ungarisches Militär-Verdienstkreuz 3. Klasse mit der Kriegsdekoration
 
 **22. 11. 1917** Türkischer Eiserner Halbmond
+
+**27. 08. 1918** Verwundeten-Abzeichen in mattweiß (3 Verwundungen)
