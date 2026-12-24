@@ -66,7 +66,7 @@
 
 **21. 02. 1916** [A battle happened here...Rank: *Oberleutnant*](page2.html#Schlacht-bei-Verdun)
 
-**10. 04. 1916** von der Stelle des REgimentsadjutanten enthoben
+**10. 04. 1916** von der Stelle des Regimentsadjutanten enthoben
 
 **11. 04. 1916** Führer der 11. Kompanie/Infanterie-Regiment Nr. 52 (bis 25. 4. 1916)
 
